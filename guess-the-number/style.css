@@ -1,0 +1,45 @@
+body{
+    background-color: antiquewhite;
+    font-size: large;
+}
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+    background-color: rgb(240, 210, 174);
+    padding: 5px 0px;
+}
+
+.container{
+    background-color:#FFF ;
+    height: 500px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin: auto auto;
+    padding: 10px;
+}
+
+input, label{
+    display: block;
+    margin: auto auto;
+    text-align: center;
+    margin-top: 20px;
+    height: 20px;
+    font: bold 20px 'Courier New', Courier, monospace;
+}
+
+button{
+    display: block;
+    text-align: center;
+    margin: auto auto;
+    margin-top: 20px;
+    width: 100px;
+    height: 40px;
+}
+
+.previousGuess, .remainingChances, .newPara{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
